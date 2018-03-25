@@ -1,5 +1,5 @@
 # Personas
-tm470 definition of personas to support user stories and development tasks and backlog.
+tm470 definition of personas to support user stories and tasks to go into backlog.
 
 ## Vehicle Owner
 As a car owner I am concerned about the ability to best assure that the care and attention I have spent on my vehicle through my ownership is reliablly represented in the event that I come to sell my vehicle.
@@ -16,4 +16,10 @@ I want t represent the vehicle I am seeling in the best possible light.  I want 
 I am aware that a used car market will potentially deter new sales, however, I am also aware that the reputation of a used vehicle being reliable will also inform some buyers as to which new car will have a reliable operation well past it is considered 'nearly new'.  I have a network of dealerships and authorised service centres, when an vehicle owner has work performed at a main dealer location I would expect that work to carry a high degree of reliability that it is performed in line with my requirements.  I also am aware that the independant sector has specialised, but not official, service and workshop organisations that may benefit from being recognised as having a high degree of quality and care in terms of how they service and maintain my vehicle types.
 
 ## Specialist Garage
-As a garage that is specialised in the maintenance and management of a specific vehicle marquee I attract customers that wish to maintain specialist knowledge when their vehicle is maintained but do not wish to pay the percieved higher prices that a main dealer attracts.  
+As a garage that is specialised in the maintenance and management of a specific vehicle marquee I attract customers that wish to maintain specialist knowledge when their vehicle is maintained but do not wish to pay the percieved higher prices that a main dealer attracts.
+
+## Government
+Government has a responsibility to prevent fraud and support safety in terms of the vehicles on the road.  As a government we are keen to see theservice histories of used vehicles being assured to prevent buyers from being misled or lied to on the historic care and attention a vehicle may have recieved.  We understand that legislating may have a consequence in that it increases costs for business, that are passed to consumers, and may also cause the fraudulent behaviour to continue unless the industry itself gets behind a solution to improve information quality.
+
+## Insurance Organisations
+As an organisation that is concerned with risk and better identifying potential costs I am interested in the validated history of a car to both better tailor my insurance to owners that are careful and consciencous with their vehicles and also support buyers in offering premiums tailored to an understanding of a vehicles condition based on historic records rather than assuming all cars are roadworthy and euitable in terms of activities and behaviours that may contribute to its current suitability, likelyhood to fail or general roadworthyness.
