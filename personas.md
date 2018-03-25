@@ -20,6 +20,7 @@ As a garage that is specialised in the maintenance and management of a specific 
 
 ## Government
 Government has a responsibility to prevent fraud and support safety in terms of the vehicles on the road.  As a government we are keen to see theservice histories of used vehicles being assured to prevent buyers from being misled or lied to on the historic care and attention a vehicle may have recieved.  We understand that legislating may have a consequence in that it increases costs for business, that are passed to consumers, and may also cause the fraudulent behaviour to continue unless the industry itself gets behind a solution to improve information quality.
+I have provided the facility that the MOT certificate and advisory information is posted onto my website but understand that I am relying on both the inspection network being without fault, the MOT advisory list as an indicator of actual condition and that repairs and remediation for MOT purposes have been carried out by a reputable organisation.
 
-## Insurance Organisations
+## Insurance Organisation
 As an organisation that is concerned with risk and better identifying potential costs I am interested in the validated history of a car to both better tailor my insurance to owners that are careful and consciencous with their vehicles and also support buyers in offering premiums tailored to an understanding of a vehicles condition based on historic records rather than assuming all cars are roadworthy and euitable in terms of activities and behaviours that may contribute to its current suitability, likelyhood to fail or general roadworthyness.
