@@ -7,7 +7,7 @@ I currently bring my Service Record with me to each service of my vehicle and ha
 I am typically getting my vehicle serviced annually in line with the the Service Schedule, I also synchronise my servicing with the annual MOT when my vehicle is over three years old.
 
 ## Vehicle Buyer
-I am looking to purchase a used vehicle.  I am interested in the background of a vehicle so that I may better relate teh asking price to the condition I see and the history of the vehicle.  I am interested in both the official service record, the MOT advisory record and the evidence the seller can provide to me in terms of work done preventatively.
+As a buyer I am looking to purchase a used vehicle.  I am interested in the background of a vehicle so that I may better relate teh asking price to the condition I see and the history of the vehicle.  I am interested in both the official service record, the MOT advisory record and the evidence the seller can provide to me in terms of work done preventatively.
 
 ## Vehicle Seller
 I want t represent the vehicle I am seeling in the best possible light.  I want to be able to reliablly assure the history and prove that it has been maintained over its life.  When I have spent the money and time in maintaining the vehicle outside the service requirements I also want to be able to demonstrate I have used reliably, reputable and high quality organisaitons.
@@ -17,6 +17,9 @@ I am aware that a used car market will potentially deter new sales, however, I a
 
 ## Specialist Garage
 As a garage that is specialised in the maintenance and management of a specific vehicle marquee I attract customers that wish to maintain specialist knowledge when their vehicle is maintained but do not wish to pay the percieved higher prices that a main dealer attracts.
+
+## Local Garage
+As a local garage I am dealing with much older vehicles, I am not associated with a specific marque and provide value for money for a basic service capability.  Often I am performing servicing as part of a pre-MOT check and I rely on word of mouth and local advertising to build and sustain my business.  I do stamp and maintain service records but often I do not see records, the service history is incomplete or the intervals are beyond the manufacturers recommendations.
 
 ## Government
 Government has a responsibility to prevent fraud and support safety in terms of the vehicles on the road.  As a government we are keen to see theservice histories of used vehicles being assured to prevent buyers from being misled or lied to on the historic care and attention a vehicle may have recieved.  We understand that legislating may have a consequence in that it increases costs for business, that are passed to consumers, and may also cause the fraudulent behaviour to continue unless the industry itself gets behind a solution to improve information quality.
