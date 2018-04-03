@@ -25,7 +25,27 @@ As a Specialist Garage I need to focus on customer service for repeat business a
 ## Quality Recognition
 As a Specialist Garage I have the same need as a Main Dealer, my work is of a high standard and to manufacturer recognised quality guidelines.  I would like to have my reputation and quality recognised as a value driver that generally means my prices are slightly higher than a general local garage network.
 
-# Equipment Investment is Limited
+## Equipment Investment is Limited
 As a low margin organisation I have limited ability to contribute to expensive and complex IT systems.  I would like to be able to use my existing computers and networks without significant investment, replacement or upgrading.
 
 # Vehicle Buyer
+## Data is Reliable
+I need to know that a Service Record for a vehicle is correct and reliable.  The addition price I pay for having a long, high quality and reputable dealership history needs to be reliable.
+
+## Data Access is Simple
+As a Buyer I need to quickly validate histories quickly and against multiple vehicles.  My buying decisions are influenced by the completeness, accuracy and authenticity of service record data.
+
+## Identify Intities
+In order to support validating dealerships and organisations I need to reconcile service data with organisations that take part.
+
+## History of Activity
+As a buyer I would like to know what was done at the service and any intermediate works that have taken place.  The data allows me to reconcile MOT Advisory data with actual work performed.
+
+# Vehicle Seller
+## Record as a Value Driver
+As a Vehicle Seller I would like to use the service record as a value driver for the marketing of the vehicle.  I need to easily identify the record so that potential buyers can quickly see the provenance of the record data.
+
+## Encouragement to Maintain Vehicle
+As a seller I have spent time and money on maintaining my vehicle and I would like to be able to demonstrate the tasks and organisations involved in maintaining it, this includes aftermarket modifications.
+
+# Government Organisation
