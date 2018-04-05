@@ -49,3 +49,21 @@ As a Vehicle Seller I would like to use the service record as a value driver for
 As a seller I have spent time and money on maintaining my vehicle and I would like to be able to demonstrate the tasks and organisations involved in maintaining it, this includes aftermarket modifications.
 
 # Government Organisation
+## Fraud Prevention
+As a government organisation I would like to have the industry self regulate for fraudulent activity across all manufacturers.
+
+## Reconcile data sets
+As an organisation that is actively taxing vehicles that are on the road I would like to capture service record data to reconcile MOT, Tax and Service data to identify tax and MOT avoidance.
+
+## Provide Assurance on data
+As a government I already provide assurance on MOT data and information on advisory findings, tax status and insurance details.  I would like to allow consumers to reconcile all data sets to gain a comprehensive view of history before a buyer invests.
+
+## Deeper Information on Cat C/D
+As a vehicle category that identifies vehicles that are un-economical to repair, but not necessarily un-safe, I would like to provide consumers with more data on the steps taken to resolve/repair vehicles.
+
+# Insurance organisation
+## Identify High Risk Vehicles
+As an insurer I can use vehicle maintenance and service history to identify greater chance of failure in the vehicle.  The irrefutable history of a vehicle will allow me to make risk based decisions when I set premiums on specific vehicles.
+
+## Identify High Risk Owners
+As an insurer I may be able to identify people that are more likely to care for their vehicle will also be more likely to avoid behaviour that would case a claim.  The data for which individuals are maintaining vehicles effectively would allow me to set premiums associated to more granular risk profiles.
