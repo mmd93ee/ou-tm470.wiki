@@ -33,12 +33,10 @@ The primary goal of this project is to prove that a number of disconnected and u
 Additionally the quality of work needs to be assured through a recognised means of creating a hierarchy between manufacturer, main dealer and authorised dealerships and specialists.
 As part of this project I will also produce a data model and identify key data attributes that will be required in order to provide a consistent and reliable method of identifying vehicles, activities and organisations.
 
-
-
 # Requirements Management
 The project is broken into tasks that relate to personas as below, with each task being developed within a sprint.
 
-[PERSONAS] ---> [USER STORIES] ---> [TASKS] ---> [SPRINT PLAN]
+[PERSONAS](personas.md) ---> [USER STORIES](stories.md) ---> [TASKS](tasks.md) ---> [SPRINT PLAN](sprints.md)
 
 ## PERSONAS
 Definition of the broad stakeholder groups / identities within the boundary of the system.
