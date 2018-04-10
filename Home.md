@@ -38,14 +38,14 @@ The project is broken into tasks that relate to personas as below, with each tas
 
 [PERSONAS](personas.md) ---> [USER STORIES](stories.md) ---> [TASKS](tasks.md) ---> [SPRINT PLAN](sprints.md)
 
-## [PERSONAS](personas.md)
+## PERSONAS ([personas.md](personas.md))
 Definition of the broad stakeholder groups / identities within the boundary of the system.
 
-## USER STORIES
+## USER STORIES ([stories.md](stories.md))
 High level explanation of a user experience or requirement in the context of the system user.
 
-## TASKS
+## TASKS ([tasks.md](tasks.md))
 Each story is broken into a set of tasks that need to be accomplished to deliver the overall story.
 
-## SPRINT PLAN
+## SPRINT PLAN ([sprints.md](sprints.md))
 Tasks are built into backlog that is then groomed and then placed into sprints to be executed as blocks of capability.
