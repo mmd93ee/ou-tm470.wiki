@@ -38,7 +38,7 @@ The project is broken into tasks that relate to personas as below, with each tas
 
 [PERSONAS](personas.md) ---> [USER STORIES](stories.md) ---> [TASKS](tasks.md) ---> [SPRINT PLAN](sprints.md)
 
-## PERSONAS
+## [PERSONAS](personas.md)
 Definition of the broad stakeholder groups / identities within the boundary of the system.
 
 ## USER STORIES
