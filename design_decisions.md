@@ -3,9 +3,22 @@ In order to support immutability of the data and an enduring history / transacti
 
 # Blockchain Consensus Algorithm
 
+# Blockchain Private or Public
+I will use a private blockchain, i.e. the Blockchain has a permission mechanism that controls access to blocks, assets and data.  
+
+I will assume that participants in the blockchain are contained within the industry and will likely be hosted on a private network with ingress for public data queries.
+
+I will not be designing a Blockchain that is public, whereby the community owns the consensus algorithm and trust is based on > 66% consensus on the network.  The primary goal is to provide digital history of service records, and a timestamped ledger.
+
 # Data model
 The data model will consist of two files, a descriptive text that provides a reference to the model.  The model will be written in #JSON#.
 
 In order to avoid issues with Data Privacy owner details will not be stored.
 
 In order to avoid tracking and data aging and duplication problems the address of a vehicle will not be stored, the approximate location can be assumed based on the locations being used for servicing activities.
+
+For data that already exists within a V5C there will not be a duplication of recording unless it provides a distinct advantage to identifying a vehicle without knowledge of the V5 reference number.
+
+For Garage Types we will not record if they previously had a different designation, for example 'Main Dealer' to 'Specialist Garage'.  We will only record the current designation.
+
+The 'Identifier' for a garage will be associated with a named person that is also associated with the registered business the identifier is

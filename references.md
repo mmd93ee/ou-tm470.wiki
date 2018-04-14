@@ -8,6 +8,7 @@ Sawtooth and Supply Chain example; https://sawtooth.hyperledger.org/examples/sea
 
 Comparing Blockchain Platforms; http://radiostud.io/eight-blockchain-platforms-comparison/ (Accessed 13th April 2018)
 
+Dirrerences between Public and Private Blockchain; https://www.slideshare.net/coinspark/understanding-private-blockchains (Accessed 14th April 2018)
 
 ## PKI and Security
 
@@ -18,3 +19,12 @@ Data Modelling; http://www.agiledata.org/essays/dataModeling101.html (Accessed 1
 How to spot fake histories; http://www.autoexpress.co.uk/car-news/58853/how-spot-a-fake-service-history (Accessed 13th April 2018)
 
 Value of History; https://hpicheck.com/blog/the-importance-of-a-service-history/ (Accessed 18th April 2018)
+
+# Data Modelling
+JSON Schema Specificationl; http://json-schema.org/ (Accessed 14th April 2018)
+
+Understanding JSON Schema; https://spacetelescope.github.io/understanding-json-schema/basics.html (Accessed 14th April 2018)
+
+YAML vs JSON; http://sangsoonam.github.io/2017/03/13/yaml-vs-json.html (Accessed 14th April 2018)
+
+JSON Schema Example; http://json-schema.org/examples.html (Accessed 14th April 2018)
