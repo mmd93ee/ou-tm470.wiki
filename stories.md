@@ -5,6 +5,8 @@ tm470 definition of stories to support creation tasks to go into backlog.
 ## Updates to Records
 As a Vehicle Owner I need to have my servicing records updated automatically as activities are carried out on my vehicle.  I do not expect to have to independently have to manage the record set myself.
 
+I would like to be able to validate that the data being associated to my vehicle is accurate and have the opportunity to review and reject/accept the data before it is committed to an immutable recordset.
+
 ## Record Checks
 As a Vehicle Owner I would like to be able to check the accuracy of my records and to validate that updates are occurring as my vehicle is being serviced.  This is important to me to provide confidence that I have a history in the event I sell my vehicle in the future or my insurance company requires the data to better assess risk.
 
