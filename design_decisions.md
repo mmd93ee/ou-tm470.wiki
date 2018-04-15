@@ -1,7 +1,8 @@
 # Database Platform
 In order to support immutability of the data and an enduring history / transaction timeline the database layer will be provided through blockchain.
 
-# Blockchain Consensus Algorithm
+# Blockchain Consensus
+The Owner will provide an email address at the point of work being completed and will use it to validate if the work completed as identified by the garage and that the owner wishes the entry to be added to the ledger.
 
 # Blockchain Private or Public
 I will use a private blockchain, i.e. the Blockchain has a permission mechanism that controls access to blocks, assets and data.  
@@ -11,9 +12,9 @@ I will assume that participants in the blockchain are contained within the indus
 I will not be designing a Blockchain that is public, whereby the community owns the consensus algorithm and trust is based on > 66% consensus on the network.  The primary goal is to provide digital history of service records, and a timestamped ledger.
 
 # Data model
-The data model will consist of two files, a descriptive text that provides a reference to the model.  The model will be written in #JSON#.
+The data model will consist of two files, a descriptive text that provides a reference to the model.  The model will be written in JSN since it is more human readable than XML with a supported Schema definition (JSON Schema)
 
-In order to avoid issues with Data Privacy owner details will not be stored.
+In order to avoid issues with Data Privacy owner details will not be stored.  This impacts the ability for Insurance Organisations (see Personas) to identify people that are historically careful in maintaining vehicles.
 
 In order to avoid tracking and data aging and duplication problems the address of a vehicle will not be stored, the approximate location can be assumed based on the locations being used for servicing activities.
 
@@ -21,4 +22,7 @@ For data that already exists within a V5C there will not be a duplication of rec
 
 For Garage Types we will not record if they previously had a different designation, for example 'Main Dealer' to 'Specialist Garage'.  We will only record the current designation.
 
-The 'Identifier' for a garage will be associated with a named person that is also associated with the registered business the identifier is
+The 'Identifier' for a garage will be associated with a named person that is also associated with the registered business
+
+# Architectural Principles
+The system will be event driven application design.  The overall system is a collection of external events that require validation prior to being written to an immutable platform.
