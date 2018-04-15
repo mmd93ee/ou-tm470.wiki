@@ -26,3 +26,9 @@ The 'Identifier' for a garage will be associated with a named person that is als
 
 # Architectural Principles
 The system will be event driven application design.  The overall system is a collection of external events that require validation prior to being written to an immutable platform.
+
+It is the owner of the vehicles responsibility that they have entries placed onto the ledger that represent the vehicle.
+
+Any organisation can be added to the system, but the organisation may not exist on the Blockchain until it performs an activity to avoid spurious creation attempts.
+
+Any vehicle can be added to the system but it will not exist on the Blockchain until an entry is created for it to perform work.
