@@ -1,6 +1,6 @@
-#Risk Log
+# Risk Log
 
-##Complexity of blockchain may impact my ability to develop a suitable prototype
+## Complexity of blockchain may impact my ability to develop a suitable prototype
 Unable to build a prototype or use blockchain in the design.
 ###Liklihood
 Low
