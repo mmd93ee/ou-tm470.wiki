@@ -20,6 +20,8 @@ How to spot fake histories; http://www.autoexpress.co.uk/car-news/58853/how-spot
 
 Value of History; https://hpicheck.com/blog/the-importance-of-a-service-history/ (Accessed 18th April 2018)
 
+List of Service Stamps on eBay; https://www.ebay.co.uk/sch/i.html?_odkw=service+stamp+bmw&_osacat=0&_from=R40&_trksid=m570.l1313&_nkw=service+stamp&_sacat=0 (Accessed 15th April 2018)
+
 # Data Modelling
 JSON Schema Specificationl; http://json-schema.org/ (Accessed 14th April 2018)
 
