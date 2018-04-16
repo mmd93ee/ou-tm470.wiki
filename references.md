@@ -30,3 +30,7 @@ Understanding JSON Schema; https://spacetelescope.github.io/understanding-json-s
 YAML vs JSON; http://sangsoonam.github.io/2017/03/13/yaml-vs-json.html (Accessed 14th April 2018)
 
 JSON Schema Example; http://json-schema.org/examples.html (Accessed 14th April 2018)
+
+
+# Others
+Github, 2017, https://octoverse.github.com/ (Accessed 13th April 2018)
