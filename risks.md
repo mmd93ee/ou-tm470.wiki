@@ -27,3 +27,10 @@ It may be that GDPR and other privacy requirements impact the ability to place p
 Medium
 ### Management Plan
 Accept.  In the event I need a data model with data that is subject to controls then re-vist the data model and investigate tokenizing data that requires controls.
+
+## Complex solution to implement message exchange for approving ledger entries
+The additional requirement for owners to approve entry data may make the solution complex to develop due to systems involved in data validation, record retention, message flows etc.
+### Liklihood
+Medium
+### Management Plan
+Accept.  In the event the solution may run out of time to implement then re-focus on Blockchain and impelemnt the message solution as a 'stub' feature.

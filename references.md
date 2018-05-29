@@ -8,7 +8,10 @@ Sawtooth and Supply Chain example; https://sawtooth.hyperledger.org/examples/sea
 
 Comparing Blockchain Platforms; http://radiostud.io/eight-blockchain-platforms-comparison/ (Accessed 13th April 2018)
 
-Dirrerences between Public and Private Blockchain; https://www.slideshare.net/coinspark/understanding-private-blockchains (Accessed 14th April 2018)
+Differences between Public and Private Blockchain; https://www.slideshare.net/coinspark/understanding-private-blockchains (Accessed 14th April 2018)
+
+Coding Blockchain in Go;
+https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc (Accessed 26th May 2018)
 
 ## PKI and Security
 
