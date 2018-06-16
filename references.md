@@ -14,6 +14,7 @@ Coding Blockchain in Go;
 https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc (Accessed 26th May 2018)
 
 ## PKI and Security
+https://raymii.org/s/tutorials/OpenSSL_command_line_Root_and_Intermediate_CA_including_OCSP_CRL%20and_revocation.html (Accessed 17th June 2018)
 
 ## Modelling and Syntax Notations
 Data Modelling; http://www.agiledata.org/essays/dataModeling101.html (Accessed 11th April 2018)
