@@ -33,4 +33,4 @@ The additional requirement for owners to approve entry data may make the solutio
 ### Liklihood
 Medium
 ### Management Plan
-Accept.  In the event the solution may run out of time to implement then re-focus on Blockchain and impelemnt the message solution as a 'stub' feature.
+Accept.  In the event the solution may run out of time to implement then re-focus on Blockchain and implement the message solution as a 'stub' feature.

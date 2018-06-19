@@ -35,3 +35,10 @@ It is the owner of the vehicles responsibility that they have entries placed ont
 Any organisation can be added to the system, but the organisation may not exist on the Blockchain until it performs an activity to avoid spurious creation attempts.
 
 Any vehicle can be added to the system but it will not exist on the Blockchain until an entry is created for it to perform work.
+
+The Blockchain can hold data records, it cannot be used to provide validation or details of data entries, for example;
+- Organisations and relationships / certificate status.
+- Cache data for vehicle identifiers or garages to support data query.
+
+# Security
+The certificates will not be implemented with a CRL capability at this stage, it is sufficient to implement the CA hierarchy and prove digital signatures for now.
