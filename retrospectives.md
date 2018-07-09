@@ -60,6 +60,8 @@ Assessment of the use of an intermediate database needs to be defered and may no
 ### End status
 In progress.
 ### What worked well
-Using Sprints to plan work and Github to store the entire management log for the project, decisions, risks and other areas will work well for documenting progress and afirming the solution.
+Using Sprints to plan work and Github to store the entire management log for the project, decisions, risks and other areas will work well for documenting progress and affirming the solution.
+Investment in early stages on User Stories and logging Design Decisions has supported the state I am currently at.
 ### What didn't work well and needs to Change
-As expected I have not left enough time to write TMA03 to the level I would like.  On reflection the TMA is duplicating the work I have already made available online under the project wiki and I could potentially have worked out a way of auto-generating project status and progress through parsing the wiki and project data from github.
+On reflection the TMA is duplicating the work I have already made available online under the project wiki and I could potentially have worked out a way of auto-generating project status and progress through parsing the wiki and project data from Github.
+
