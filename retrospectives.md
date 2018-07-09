@@ -1,19 +1,14 @@
-###End status
-
-###What worked well
-
-###What didn't work well and needs to Change
-#Reflectives
+# Reflectives
 Reflectives capture the work done within the sprint and lookup back upon what has worked well, what has not worked so well and what we can change for subsequent sprints.
 
-##Sprint 1: Delivery of the Data Model
-###End status
+## Sprint 1: Delivery of the Data Model
+### End status
 The data model was developed as a JSON Schema file.  The wider model with data fields is captured within the project wiki.
 
-###What worked well
+### What worked well
 JSON Schema is a useful extension that can be used to validate input JSON data to make sure it is compliant prior to data processing.  The use of the wiki is proving invaluable and the github Kanban board is a simple and effective way of tracking work.
 
-###What didn't work well and needs to Change
+### What didn't work well and needs to Change
 The data model is developed very early on.  Some of the less functional requirements are not yet known, such as how to relate identifiers to the data model.
 
 ##Sprint 2: Delivery of technology decisions for Blockchain, Web Server and Network Topology
