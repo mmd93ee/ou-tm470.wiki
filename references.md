@@ -16,6 +16,8 @@ https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-line
 ## PKI and Security
 http://pki-tutorial.readthedocs.io/en/latest/simple/root-ca.conf.html (Accessed 10th June 2018)
 
+https://jamielinux.com/docs/openssl-certificate-authority/appendix/intermediate-configuration-file.html (Accessed 1st July 2018)
+
 
 ## Modelling and Syntax Notations
 Data Modelling; http://www.agiledata.org/essays/dataModeling101.html (Accessed 11th April 2018)

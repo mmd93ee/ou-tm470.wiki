@@ -5,7 +5,9 @@ In order to support immutability of the data and an enduring history / transacti
 The Owner will provide an email address at the point of work being completed and will use it to validate if the work completed as identified by the garage and that the owner wishes the entry to be added to the ledger.
 
 # Blockchain
-The payload specific to the data model will be formed from JSON entries against higher level block level attributes.  This will allow the lower level detail (e.g. vehicle identifiers such as adding digitial identifiers in future) does not require a fundamental change to the object model within the blockchain itself.
+The payload specific to the data model will be formed from JSON entries against higher level block level attributes.  This will allow the lower level detail (e.g. vehicle identifiers such as adding digital identifiers in future) does not require a fundamental change to the object model within the blockchain itself.
+
+To be added as FURTHER ACTIVITY is the understanding of how data queries against a blockchain work, for example, if you need to view 'all vehicles associated with organisation X' then the computational cost to inspect each block may be too great.  Solution needed that preserves data integrity.
 
 # Blockchain Private or Public
 I will use a private blockchain, i.e. the Blockchain has a permission mechanism that controls access to blocks, assets and data.  
@@ -40,5 +42,11 @@ The Blockchain can hold data records, it cannot be used to provide validation or
 - Organisations and relationships / certificate status.
 - Cache data for vehicle identifiers or garages to support data query.
 
+The Web Server will be deployed programmatically, in practice the web server will not be decoupled from the overall system and will be deployed using language native TCP listeners.  The implication is that we do not need to deploy a standalone web server to provide static (or dynamically created, but static deployed) content.
+
 # Security
 The certificates will not be implemented with a CRL capability at this stage, it is sufficient to implement the CA hierarchy and prove digital signatures for now.
+
+For the Root and Intermediate CA structure the Organisation and Organisational Unit are optional components since it is likely the intermediate will not be directly associated with the root due to the way the organisations are independent.
+
+The Domain Component is used to identify the master DNS domain of the system, in this case md5589.open.ac.uk.  All certificates need to represent this name and it will be a representation of <URI>.<DOMAIN>.  This allows for the validation of the name used to access against the name of the certificate.

@@ -1,0 +1,70 @@
+###End status
+
+###What worked well
+
+###What didn't work well and needs to Change
+#Reflectives
+Reflectives capture the work done within the sprint and lookup back upon what has worked well, what has not worked so well and what we can change for subsequent sprints.
+
+##Sprint 1: Delivery of the Data Model
+###End status
+The data model was developed as a JSON Schema file.  The wider model with data fields is captured within the project wiki.
+
+###What worked well
+JSON Schema is a useful extension that can be used to validate input JSON data to make sure it is compliant prior to data processing.  The use of the wiki is proving invaluable and the github Kanban board is a simple and effective way of tracking work.
+
+###What didn't work well and needs to Change
+The data model is developed very early on.  Some of the less functional requirements are not yet known, such as how to relate identifiers to the data model.
+
+##Sprint 2: Delivery of technology decisions for Blockchain, Web Server and Network Topology
+###End status
+The decision criteria to support design work have initially been made.
+###What worked well
+Deciding, or forcing the decision, on technology design early allowed some quick analysis of the likely solutions to be discounted.  The final Design Decisions document will be developed throughout the project but this is a good start.
+###What didn't work well and needs to Change
+I have a large gap in my understanding of Blockchain and languages that can be used to effectively build some of the 'wrapper' capabilities around it, such as Encryption and Web Servers.  I will need to increase my knowledge in the area of Go programming.
+
+##Sprint 3: Education on Blockchain and language decisions.  Investigate organisational hierarchy.
+###End status
+I managed to work through the language choices for Blockchain based on the amount of material available for programming blockchain and API servers within a single language construct.  I want to avoid using different technologies for different 'layers' in the design.  The easiest solution would be to build a web server (e.g. Apache) and to have the system output html files to be statically served.
+###What worked well
+A number of languages have abstractions of the TCP/IP streaming capabilities needed to dynamically provide an API endpoint.  The ability to shift content out from this Sprint as time ran out was useful.
+###What didn't work well and needs to Change
+The hierarchy has not been possible to complete and will move to SPRINT 5.
+
+##Sprint 4: Build a prototype Blockchain
+###End status
+Prototype has been built using golang and a number of supporting libraries from third parties.  The prototype is available within the main OU-TM470 code base under 'Education\Go'
+###What worked well
+The use of a stepped through example worked well, particularly since it covers the key areas required in my solution.
+###What didn't work well and needs to Change
+The use of third party libraries removes the visibility into how the code works, in my version I would like to develop the web, JSON and other components directly.
+
+##Sprint 5: Organisational Identity and openssl education
+###End status
+I have worked through how to construct a rootCA and create intermediate certificates that can be used to sign down-stream requests.  The use of certificates allows for specific entries within the Blockchain to be signed by the owning organisation.  This can be used to validate the authenticity of submissions.
+###What worked well
+OpenSSL has been around for a number of years and a large volume of reference material is available both on the openSSL website and also the internet more generally.  I created a shell script to run the builds to reduce the time it took to itterate through the configuration.
+###What didn't work well and needs to Change
+I under-estimated the time it takes to debug SSL.  Even though a wealth of documentation is available it relates to older versions, configuration that is different or deprecated features.  Due to complex configuration issues I have not managed to complete how the certificates work below the intermediate CA.
+
+The errors in openSSL are complex to understand and a significant amount of time was lost chasing down resolution.  Future sprints to be less ambitous on output and to also appreciate that working an hour a day is not the same as a sustained 6-8 hr run at a problem.
+
+##Sprint 6: Build final security environment for organisational validation.  First pass on Blockchain with data model.  Assess intermediate data repo. for user query.
+
+###End status
+This is a complex sprint ahead of TMA03 and I have needed to reduce the work within it to bring TMA03 forward.  The Blockchain package build has started, as has the web server and a mechanism for persisting data.
+
+###What worked well
+Using Go as the language you are both limited in what language construts you can use, however, the language is feature rich and many complex tasks in Java (The Open University language of choice) are much simplier in Go.
+
+###What didn't work well and needs to Change
+Assessment of the use of an intermediate database needs to be defered and may not be completed.  The subject of data queries against a blockchain is not well documented and requires investment in understanding performance and operational issues.
+
+##Sprint 7: TMA03
+###End status
+In progress.
+###What worked well
+Using Sprints to plan work and Github to store the entire management log for the project, decisions, risks and other areas will work well for documenting progress and afirming the solution.
+###What didn't work well and needs to Change
+As expected I have not left enough time to write TMA03 to the level I would like.  On reflection the TMA is duplicating the work I have already made available online under the project wiki and I could potentially have worked out a way of auto-generating project status and progress through parsing the wiki and project data from github.

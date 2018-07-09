@@ -27,20 +27,25 @@ Education on ssl, create initial hierarchy.
 20 Jun 18	- 04 Jul 18
 Build security environment and create certificates for organisations.
 Create first pass on Blockchain with data model.
-Assess user queries and see if we need to hold intermediate data records to support search.
+>>> MOVE TO S8.  Assess user queries and see if we need to hold intermediate data records to support search.
 
 ## Sprint 7
 06 Jul 18	- 20 Jul 18	TMA03
+Implement full data model into Blockchain
 
 ## Sprint 8
 22 Jul 18	- 05 Aug 18
-Build web interface to support User Stories.
+Assess if we need an intermediate data repository to answer specific queries on aggregated data sets.
+Finish Blockchain package.
 
 ## Sprint 9
 07 Aug 18	- 21 Aug 18
+From S9: Build web interface to support User Stories.
+Implement API into Blockchain (Data Handlers).
 
 ## Sprint 10
 23 Aug 18	- 06 Sep 18
+Continue to build web interface for end user interactions.
 
 ## Sprint 11
 08 Sep 18	- 22 Sep 18	EMA
