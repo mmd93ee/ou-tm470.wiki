@@ -1,5 +1,5 @@
-# Reflectives
-Reflectives capture the work done within the sprint and lookup back upon what has worked well, what has not worked so well and what we can change for subsequent sprints.
+# Retrospectives (Retros)
+Retros' capture the work done within the sprint and lookup back upon what has worked well, what has not worked so well and what we can change for subsequent sprints.
 
 ## Sprint 1: Delivery of the Data Model
 ### End status
