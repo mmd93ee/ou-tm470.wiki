@@ -56,12 +56,25 @@ Using Go as the language you are both limited in what language construts you can
 ### What didn't work well and needs to Change
 Assessment of the use of an intermediate database needs to be defered and may not be completed.  The subject of data queries against a blockchain is not well documented and requires investment in understanding performance and operational issues.
 
-## Sprint 7: TMA03
+## Sprint 7: TMA03 and Data Model built out
 ### End status
-In progress.
+TMA03 was successfully submitted and data model is in main package.
 ### What worked well
 Using Sprints to plan work and Github to store the entire management log for the project, decisions, risks and other areas will work well for documenting progress and affirming the solution.
 Investment in early stages on User Stories and logging Design Decisions has supported the state I am currently at.
+
+The data model has had some areas collapsed into smaller strut's.  The fields that have a 'previous' and 'current' data construct are represented as an array, with the last index entry as the current value.
 ### What didn't work well and needs to Change
 On reflection the TMA is duplicating the work I have already made available online under the project wiki and I could potentially have worked out a way of auto-generating project status and progress through parsing the wiki and project data from Github.
 
+The data model is currently in the main package, ideally I would pull this out into an alternative package to aid reading of the main body.
+
+## Sprint 8: Finish Blockchain Package and Assess Intermediate data repo.
+### End status
+Blockchain is still being worked through, so will carry into S9.  The need for intermediate data repositories has been identified and is required.
+### What worked well
+Assessing the need for intermediate storage as a decision point helped with focusing on core functional requirements.
+### What didn't work well and needs to Change
+The completion of Blockchain package is too broad and should have been split further to become an Epic.  The intermediate data stores are needed but are highly dependant on the queries being run against the chain since each repo. would ideally be tailored for the query type being performed.
+
+I have hit an issue in how the package is arranged, within SCM the packages for data persistence, web server and blockchain are all within a single repository but this is not working when they are also dependencies between packages since 'go get' expects to see a .git file in the root of each package.

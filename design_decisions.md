@@ -9,6 +9,16 @@ The payload specific to the data model will be formed from JSON entries against 
 
 To be added as FURTHER ACTIVITY is the understanding of how data queries against a blockchain work, for example, if you need to view 'all vehicles associated with organisation X' then the computational cost to inspect each block may be too great.  Solution needed that preserves data integrity.
 
+The 'COLOUR' attribute will be a slice (array) with Index 0 used as current colour.  This avoids logic around moving a colour value from a field called 'current' to a field called 'previous'.
+
+Require an offline list of VEHICLES, GARAGES, EVENTTYPES to then add into chain.
+
+To support data lookups will require out of chain data lookups based on query type.
+
+Garage struct is collapsed to not have a seperate type for the owner and the ownerID to support brevity of the program.
+
+The hash in the block is created from the v5c number, time, previous hash and blockid
+
 # Blockchain Private or Public
 I will use a private blockchain, i.e. the Blockchain has a permission mechanism that controls access to blocks, assets and data.  
 
