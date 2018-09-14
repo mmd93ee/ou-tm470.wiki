@@ -60,3 +60,8 @@ The certificates will not be implemented with a CRL capability at this stage, it
 For the Root and Intermediate CA structure the Organisation and Organisational Unit are optional components since it is likely the intermediate will not be directly associated with the root due to the way the organisations are independent.
 
 The Domain Component is used to identify the master DNS domain of the system, in this case md5589.open.ac.uk.  All certificates need to represent this name and it will be a representation of <URI>.<DOMAIN>.  This allows for the validation of the name used to access against the name of the certificate.
+
+# Implementation
+The Garages, Vehicles and Events will be populated as a function.  In reality this would be a database load and sync to maintain an easily loadable reference data set.
+
+The replacement of the Blockchain may require implementing outside of a web handler so it will be implemented as a standalone function.
