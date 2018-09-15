@@ -75,6 +75,16 @@ Blockchain is still being worked through, so will carry into S9.  The need for i
 ### What worked well
 Assessing the need for intermediate storage as a decision point helped with focusing on core functional requirements.
 ### What didn't work well and needs to Change
-The completion of Blockchain package is too broad and should have been split further to become an Epic.  The intermediate data stores are needed but are highly dependant on the queries being run against the chain since each repo. would ideally be tailored for the query type being performed.
+The completion of Blockchain package is too broad and should have been split further to become an Epic.  The intermediate data stores are needed but are highly dependent on the queries being run against the chain since each repo. would ideally be tailored for the query type being performed.
 
 I have hit an issue in how the package is arranged, within SCM the packages for data persistence, web server and blockchain are all within a single repository but this is not working when they are also dependencies between packages since 'go get' expects to see a .git file in the root of each package.
+
+## Sprint 9: From S9: Build web interface to support User Stories.  Implement API into Blockchain (Data Handlers).
+### End status
+The API has been built into the package and I have created a human readable response if the API is hit at a point that does not have a web handler.
+
+The User Interface has not been completed and will have to be completed if time permits.  I can simulate via the API data loading and data queries so do not lose ability to execute the activities against the blockchain but it is not a 'pretty' front end.
+### What worked well
+The combined package is easier to manage and maintain.  The build of the API has decoupled the need for a web interface to manage data input.  Go as a language is very concise and buidling a web handler is a simple task.
+### What didn't work well and needs to Change
+As part of building a data model for querying the blockchain the use a a map in Go means I introduced behaviour that is not 'thread safe'.  I have lost significant amounts of time in trying to get a means of locking the map while it is being updated in the event that two connections are made and update serviceevents at the same time.

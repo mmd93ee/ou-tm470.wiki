@@ -27,7 +27,6 @@ Build security environment and create certificates for organisations.
 Create first pass on Blockchain with data model.
 >>> MOVE TO S8.  Assess user queries and see if we need to hold intermediate data records to support search.
 
-# Later Sprints (Subject to Change)
 
 ## Sprint 7
 06 Jul 18	- 20 Jul 18	TMA03
@@ -45,7 +44,7 @@ Implement API into Blockchain (Data Handlers).
 
 ## Sprint 10
 23 Aug 18	- 06 Sep 18
-Continue to build web interface for end user interactions.
+SUMMER BREAK - NO
 
 ## Sprint 11
 08 Sep 18	- 22 Sep 18	EMA
