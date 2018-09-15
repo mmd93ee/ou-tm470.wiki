@@ -65,3 +65,5 @@ The Domain Component is used to identify the master DNS domain of the system, in
 The Garages, Vehicles and Events will be populated as a function.  In reality this would be a database load and sync to maintain an easily loadable reference data set.
 
 The replacement of the Blockchain may require implementing outside of a web handler so it will be implemented as a standalone function.
+
+I will use a Lock() for the blockchain write process to make the system thread safe
